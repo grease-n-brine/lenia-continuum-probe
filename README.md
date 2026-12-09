@@ -45,7 +45,7 @@ where:
 
 Cell states advance via forward Euler integration with temporal step scale $T > 0$, clamped to $[0, 1]$:
 
-$$A_{t+1}(\mathbf{x}) = \operatorname{clip}\!\left(A_t(\mathbf{x}) + \frac{1}{T}\, G\big(U_t(\mathbf{x})\big),\; 0,\; 1\right)$$
+$$A_{t+1}(\mathbf{x}) = {clip}\left(A_t(\mathbf{x}) + \frac{1}{T}\, G\big(U_t(\mathbf{x})\big),\; 0,\; 1\right)$$
 
 ---
 
